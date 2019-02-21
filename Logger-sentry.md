@@ -1,0 +1,1 @@
+[use example](https://github.com/Tubitv/logger_sentry/wiki/Use-example)
